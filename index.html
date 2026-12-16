@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1482 Alder Lane | Reyes Home Group</title>
+  <meta name="description" content="Explore 1482 Alder Lane in Riverside Heights, Sacramento. A 3-bedroom, 2-bath home listed at $489,000.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">REYES HOME GROUP<small>Real Estate</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-navigation">Menu</button>
+    <nav class="nav-links" id="site-navigation">
+      <a href="index.html" aria-current="page">Property</a>
+      <a href="blog.html">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Featured Property · Riverside Heights, Sacramento</div>
+      <h1>A place to call home on Alder Lane.</h1>
+      <p>Discover this 3-bedroom home with an updated kitchen, a fenced backyard, and room for everyday living.</p>
+      <div class="hero-photo">
+        <img src="images/front.jpg" alt="Front exterior of 1482 Alder Lane">
+      </div>
+      <div class="price-row">
+        <div><div class="price">$489,000</div><div class="address">1482 Alder Lane · Riverside Heights, Sacramento</div></div>
+        <a class="button gold" href="#contact">Contact Dana</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-heading">The details at a glance</h2>
+      <p class="section-intro">A comfortable home with practical updates and useful features.</p>
+      <div class="stats">
+        <div class="stat"><strong>3</strong><span>Bedrooms</span></div>
+        <div class="stat"><strong>2</strong><span>Bathrooms</span></div>
+        <div class="stat"><strong>1,640</strong><span>Square feet</span></div>
+        <div class="stat"><strong>2-car</strong><span>Garage</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="container">
+      <h2 class="section-heading">Take a look around</h2>
+      <p class="section-intro">View the property photos.</p>
+      <div class="gallery">
+        <figure><img src="images/living-room.jpg" alt="Living room at 1482 Alder Lane"><figcaption>Living Room</figcaption></figure>
+        <figure><img src="images/kitchen.jpg" alt="Kitchen at 1482 Alder Lane"><figcaption>Updated Kitchen</figcaption></figure>
+        <figure><img src="images/bedroom.jpg" alt="Bedroom at 1482 Alder Lane"><figcaption>Bedroom</figcaption></figure>
+        <figure><img src="images/backyard.jpg" alt="Fenced backyard with a lemon tree"><figcaption>Backyard</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container details-grid">
+      <div>
+        <h2 class="section-heading">A home with thoughtful updates</h2>
+        <p class="section-intro">Built in 1998, this home includes several features for everyday convenience.</p>
+        <ul class="feature-list">
+          <li>New roof installed in 2023</li>
+          <li>Kitchen updated in 2021</li>
+          <li>Quartz kitchen counters</li>
+          <li>Gas range</li>
+          <li>Fenced backyard with a lemon tree</li>
+          <li>2-car garage</li>
+          <li>About a 10-minute walk to Alder Park</li>
+          <li>3 bedrooms and 2 bathrooms</li>
+        </ul>
+      </div>
+      <aside class="info-card">
+        <h3>Open House</h3>
+        <div class="open-date">Saturday, October 10</div>
+        <p>1 PM to 4 PM</p>
+        <p>Please confirm the open house date with Dana before publishing.</p>
+        <a class="button" href="#contact">Ask Dana a question</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="contact-band" id="contact">
+    <div class="container contact-wrap">
+      <div>
+        <h2>Interested in 1482 Alder Lane?</h2>
+        <p>Contact Dana Reyes at Reyes Home Group.</p>
+        <p>(555) 014-2290</p>
+      </div>
+      <a class="button" href="tel:+15550142290">Call Dana</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <span>© Reyes Home Group</span>
+    <span>1482 Alder Lane · Riverside Heights, Sacramento</span>
+  </div>
+</footer>
+<script>
+  const menuButton = document.querySelector(".menu-toggle");
+  const navigation = document.querySelector(".nav-links");
+  menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+  });
+</script>
+</body>
+</html>
