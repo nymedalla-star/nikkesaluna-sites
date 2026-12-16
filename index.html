@@ -3,116 +3,184 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>1482 Alder Lane | Reyes Home Group</title>
-  <meta name="description" content="Explore 1482 Alder Lane in Riverside Heights, Sacramento. A 3-bedroom, 2-bath home listed at $489,000.">
+  <title>1482 Alder Lane, Riverside Heights, Sacramento | Reyes Home Group</title>
+  <meta name="description" content="1482 Alder Lane in Riverside Heights, Sacramento: 3 bedrooms, 2 bathrooms, 1,640 sq ft, listed at $489,000. Open house Saturday, October 10, 1 PM to 4 PM. Contact Dana Reyes, Reyes Home Group.">
+  <meta name="theme-color" content="#1F2A44">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="1482 Alder Lane, Riverside Heights, Sacramento | $489,000">
+  <meta property="og:description" content="3 bed, 2 bath, 1,640 sq ft. Open house Saturday, October 10, 1 PM to 4 PM. Dana Reyes, Reyes Home Group.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Mulish:wght@400;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="index.html">REYES HOME GROUP<small>Real Estate</small></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="site-navigation">Menu</button>
-    <nav class="nav-links" id="site-navigation">
-      <a href="index.html" aria-current="page">Property</a>
-      <a href="blog.html">Blog</a>
-      <a href="#contact">Contact</a>
+    <a class="brand" href="index.html" aria-label="Reyes Home Group, property listing">
+      <span class="brand-name">Reyes Home Group</span>
+      <span class="brand-agent">Dana Reyes</span>
+    </a>
+    <nav aria-label="Main">
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">Listing</a>
+        <a href="blog.html">Blog</a>
+        <a class="button button-gold button-small nav-call" href="tel:+15550142290">Call Dana</a>
+      </div>
     </nav>
   </div>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="container">
-      <div class="eyebrow">Featured Property · Riverside Heights, Sacramento</div>
-      <h1>A place to call home on Alder Lane.</h1>
-      <p>Discover this 3-bedroom home with an updated kitchen, a fenced backyard, and room for everyday living.</p>
-      <div class="hero-photo">
-        <img src="images/front.jpg" alt="Front exterior of 1482 Alder Lane">
+<main id="main">
+  <section class="listing-hero" aria-labelledby="listing-title">
+    <div class="container listing-hero-grid">
+      <div>
+        <span class="eyebrow">For Sale</span>
+        <h1 id="listing-title">1482 Alder Lane</h1>
+        <p class="location">Riverside Heights, Sacramento</p>
+        <p class="listing-price">$489,000</p>
+        <p class="listing-summary">
+          <span>3 bedrooms</span><span>2 bathrooms</span><span>1,640 sq ft</span>
+        </p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="tel:+15550142290">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call Dana
+          </a>
+          <a class="button button-outline-light" href="#open-house">Open House Details</a>
+        </div>
       </div>
-      <div class="price-row">
-        <div><div class="price">$489,000</div><div class="address">1482 Alder Lane · Riverside Heights, Sacramento</div></div>
-        <a class="button gold" href="#contact">Contact Dana</a>
-      </div>
+      <figure class="hero-photo">
+        <img src="images/front.jpg" width="960" height="720" alt="Front exterior of 1482 Alder Lane: a single-story white home with dark trim, trimmed hedges, a front lawn with a tree, and a driveway leading to the garage" fetchpriority="high">
+      </figure>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" aria-labelledby="facts-title">
     <div class="container">
-      <h2 class="section-heading">The details at a glance</h2>
-      <p class="section-intro">A comfortable home with practical updates and useful features.</p>
-      <div class="stats">
-        <div class="stat"><strong>3</strong><span>Bedrooms</span></div>
-        <div class="stat"><strong>2</strong><span>Bathrooms</span></div>
-        <div class="stat"><strong>1,640</strong><span>Square feet</span></div>
-        <div class="stat"><strong>2-car</strong><span>Garage</span></div>
+      <div class="section-head">
+        <span class="eyebrow">Property Details</span>
+        <h2 id="facts-title">The home at a glance</h2>
       </div>
+      <dl class="facts">
+        <div class="fact"><dt>Bedrooms</dt><dd>3</dd></div>
+        <div class="fact"><dt>Bathrooms</dt><dd>2</dd></div>
+        <div class="fact"><dt>Square feet</dt><dd>1,640</dd></div>
+        <div class="fact"><dt>Year built</dt><dd>1998</dd></div>
+        <div class="fact"><dt>Roof</dt><dd>New in 2023</dd></div>
+        <div class="fact"><dt>Garage</dt><dd>2-car</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="section soft">
+  <section class="section section-alt" aria-labelledby="gallery-title">
     <div class="container">
-      <h2 class="section-heading">Take a look around</h2>
-      <p class="section-intro">View the property photos.</p>
-      <div class="gallery">
-        <figure><img src="images/living-room.jpg" alt="Living room at 1482 Alder Lane"><figcaption>Living Room</figcaption></figure>
-        <figure><img src="images/kitchen.jpg" alt="Kitchen at 1482 Alder Lane"><figcaption>Updated Kitchen</figcaption></figure>
-        <figure><img src="images/bedroom.jpg" alt="Bedroom at 1482 Alder Lane"><figcaption>Bedroom</figcaption></figure>
-        <figure><img src="images/backyard.jpg" alt="Fenced backyard with a lemon tree"><figcaption>Backyard</figcaption></figure>
+      <div class="section-head">
+        <span class="eyebrow">Photos</span>
+        <h2 id="gallery-title">Take a look inside</h2>
       </div>
+      <ul class="gallery">
+        <li>
+          <figure>
+            <a href="images/living-room.jpg" aria-label="View full-size living room photo">
+              <img src="images/living-room.jpg" width="1448" height="1086" loading="lazy" alt="Living room with wood-look flooring, recessed lighting, a white brick fireplace, and a large window">
+            </a>
+            <figcaption>Living Room</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <a href="images/kitchen.jpg" aria-label="View full-size kitchen photo">
+              <img src="images/kitchen.jpg" width="1448" height="1086" loading="lazy" alt="Kitchen with navy lower cabinets, white upper cabinets, quartz counters, subway tile backsplash, and a gas range">
+            </a>
+            <figcaption>Kitchen</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <a href="images/bedroom.jpg" aria-label="View full-size bedroom photo">
+              <img src="images/bedroom.jpg" width="1448" height="1086" loading="lazy" alt="Bedroom with wood-look flooring, a ceiling fan, recessed lighting, and corner windows">
+            </a>
+            <figcaption>Bedroom</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <a href="images/backyard.jpg" aria-label="View full-size backyard photo">
+              <img src="images/backyard.jpg" width="1448" height="1086" loading="lazy" alt="Fenced backyard with a wood fence, mature trees, and a concrete patio beside the back of the house">
+            </a>
+            <figcaption>Backyard</figcaption>
+          </figure>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" aria-labelledby="highlights-title">
     <div class="container details-grid">
       <div>
-        <h2 class="section-heading">A home with thoughtful updates</h2>
-        <p class="section-intro">Built in 1998, this home includes several features for everyday convenience.</p>
-        <ul class="feature-list">
+        <div class="section-head">
+          <span class="eyebrow">Highlights</span>
+          <h2 id="highlights-title">What makes this home stand out</h2>
+        </div>
+        <ul class="highlights">
+          <li>3 bedrooms and 2 bathrooms</li>
+          <li>1,640 square feet</li>
+          <li>Built in 1998</li>
           <li>New roof installed in 2023</li>
-          <li>Kitchen updated in 2021</li>
-          <li>Quartz kitchen counters</li>
-          <li>Gas range</li>
+          <li>Kitchen updated in 2021 with quartz counters and a gas range</li>
           <li>Fenced backyard with a lemon tree</li>
           <li>2-car garage</li>
           <li>About a 10-minute walk to Alder Park</li>
-          <li>3 bedrooms and 2 bathrooms</li>
         </ul>
       </div>
-      <aside class="info-card">
-        <h3>Open House</h3>
-        <div class="open-date">Saturday, October 10</div>
-        <p>1 PM to 4 PM</p>
-        <p>Please confirm the open house date with Dana before publishing.</p>
-        <a class="button" href="#contact">Ask Dana a question</a>
+
+      <aside class="visit-card" id="open-house" aria-labelledby="open-house-title">
+        <span class="eyebrow">Open House</span>
+        <h2 id="open-house-title">Come see it in person</h2>
+        <p class="visit-when">
+          <span class="visit-day">Saturday, October 10</span>
+          <span class="visit-time">1 PM to 4 PM</span>
+        </p>
+        <p class="visit-address">1482 Alder Lane, Riverside Heights, Sacramento</p>
+        <a class="button" href="tel:+15550142290">Call Dana with Questions</a>
       </aside>
     </div>
   </section>
 
-  <section class="contact-band" id="contact">
-    <div class="container contact-wrap">
+  <section class="contact-band" id="contact" aria-labelledby="contact-title">
+    <div class="container contact-grid">
       <div>
-        <h2>Interested in 1482 Alder Lane?</h2>
-        <p>Contact Dana Reyes at Reyes Home Group.</p>
-        <p>(555) 014-2290</p>
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Interested in 1482 Alder Lane?</h2>
+        <address class="agent">
+          <span class="agent-name">Dana Reyes</span>
+          <span class="agent-company">Reyes Home Group</span>
+          <a class="agent-phone" href="tel:+15550142290">(555) 014-2290</a>
+        </address>
       </div>
-      <a class="button" href="tel:+15550142290">Call Dana</a>
+      <a class="button button-gold" href="tel:+15550142290">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        Contact Dana
+      </a>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="container footer-wrap">
-    <span>© Reyes Home Group</span>
-    <span>1482 Alder Lane · Riverside Heights, Sacramento</span>
+    <span>Dana Reyes · Reyes Home Group · (555) 014-2290</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="index.html">Listing</a>
+      <a href="blog.html">Blog</a>
+    </nav>
   </div>
 </footer>
-<script>
-  const menuButton = document.querySelector(".menu-toggle");
-  const navigation = document.querySelector(".nav-links");
-  menuButton.addEventListener("click", () => {
-    const isOpen = navigation.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(isOpen));
-  });
-</script>
+
+<div class="call-bar">
+  <a class="button button-gold" href="tel:+15550142290">Call Dana · (555) 014-2290</a>
+</div>
 </body>
 </html>
