@@ -5,31 +5,49 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>3-Bed Home for Sale in Riverside Heights, Sacramento</title>
   <meta name="description" content="1482 Alder Lane, Riverside Heights: a 3 bed, 2 bath home with a new roof, an updated kitchen, a fenced yard with a lemon tree and a 2-car garage. $489,000.">
+  <meta name="theme-color" content="#1F2A44">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="3-Bed Home for Sale in Riverside Heights, Sacramento">
+  <meta property="og:description" content="1482 Alder Lane, Riverside Heights: a 3 bed, 2 bath home with a new roof, an updated kitchen, a fenced yard with a lemon tree and a 2-car garage. $489,000.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Mulish:wght@400;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+  <script src="animations.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="index.html">REYES HOME GROUP<small>Real Estate</small></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="site-navigation">Menu</button>
-    <nav class="nav-links" id="site-navigation">
-      <a href="index.html">Property</a>
-      <a href="blog.html" aria-current="page">Blog</a>
-      <a href="index.html#contact">Contact</a>
+    <a class="brand" href="index.html" aria-label="Reyes Home Group, property listing">
+      <span class="brand-name">Reyes Home Group</span>
+      <span class="brand-agent">Dana Reyes</span>
+    </a>
+    <nav aria-label="Main">
+      <div class="nav-links">
+        <a href="index.html">Listing</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a class="button button-gold button-small nav-call" href="tel:+15550142290">Call Dana</a>
+      </div>
     </nav>
   </div>
 </header>
 
-<main>
-  <section class="blog-hero">
+<main id="main">
+  <header class="blog-hero">
     <div class="container">
-      <div class="eyebrow">Property Insights · Reyes Home Group</div>
-      <h1 class="section-heading">A 3-Bed Home for Sale in Riverside Heights, Sacramento: 1482 Alder Lane</h1>
-      <p class="section-intro">A closer look at the features and details of this home.</p>
+      <span class="eyebrow">Blog · Reyes Home Group</span>
+      <h1>A 3-Bed Home for Sale in Riverside Heights, Sacramento: 1482 Alder Lane</h1>
+      <p class="byline">By <strong>Dana Reyes</strong>, Reyes Home Group</p>
+      <figure class="blog-cover">
+        <img src="images/front.jpg" width="960" height="720" alt="Front exterior of 1482 Alder Lane: a single-story white home with dark trim, a front lawn, and a driveway leading to the garage" fetchpriority="high">
+      </figure>
     </div>
-  </section>
+  </header>
 
-  <section class="section">
+  <div class="blog-body">
     <div class="container blog-layout">
       <article class="article">
         <p>If you are looking at homes for sale in Riverside Heights, Sacramento, 1482 Alder Lane is a home to see. It has 3 bedrooms, 2 bathrooms and 1,640 square feet of space. It is listed at $489,000. The house was built in 1998, and the big jobs have already been done.</p>
@@ -65,32 +83,38 @@
         <h2>Come to the Open House</h2>
         <p>You can see 1482 Alder Lane at the open house on Saturday, October 10, from 1 to 4 pm. Walk through the rooms, look at the kitchen and step out into the backyard.</p>
         <p>If you cannot come on Saturday, message me and we can find another time.</p>
-        <p><strong>Dana Reyes, Reyes Home Group • (555) 014-2290</strong></p>
+        <p class="signoff">Dana Reyes, Reyes Home Group • <a href="tel:+15550142290">(555) 014-2290</a></p>
       </article>
 
-      <aside class="sidebar">
-        <h3>1482 Alder Lane</h3>
-        <p><strong>$489,000</strong><br>3 bedrooms · 2 bathrooms<br>1,640 square feet</p>
-        <p>Riverside Heights, Sacramento</p>
-        <a class="button" href="index.html#contact">Contact Dana</a>
+      <aside class="sidebar" aria-labelledby="sidebar-title">
+        <span class="eyebrow">The Listing</span>
+        <h2 id="sidebar-title">1482 Alder Lane</h2>
+        <p class="sidebar-price">$489,000</p>
+        <ul class="sidebar-list">
+          <li>Riverside Heights, Sacramento</li>
+          <li>3 bedrooms · 2 bathrooms</li>
+          <li>1,640 square feet</li>
+          <li>Open house: Saturday, October 10, 1 PM to 4 PM</li>
+        </ul>
+        <a class="button button-gold" href="tel:+15550142290">Call Dana</a>
+        <a class="button" href="index.html">View the Listing</a>
       </aside>
     </div>
-  </section>
+  </div>
 </main>
 
 <footer class="site-footer">
   <div class="container footer-wrap">
-    <span>© Reyes Home Group</span>
-    <span><a href="index.html">Back to property listing</a></span>
+    <span>Dana Reyes · Reyes Home Group · (555) 014-2290</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="index.html">Listing</a>
+      <a href="blog.html">Blog</a>
+    </nav>
   </div>
 </footer>
-<script>
-  const menuButton = document.querySelector(".menu-toggle");
-  const navigation = document.querySelector(".nav-links");
-  menuButton.addEventListener("click", () => {
-    const isOpen = navigation.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(isOpen));
-  });
-</script>
+
+<div class="call-bar">
+  <a class="button button-gold" href="tel:+15550142290">Call Dana · (555) 014-2290</a>
+</div>
 </body>
 </html>
